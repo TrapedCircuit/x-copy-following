@@ -1,0 +1,21 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Local browser state and collected data may contain account/session metadata.
+.local/
+data/
+*.log
+cookies*.json
+cookies*.txt
+*cookies*.json
+*cookies*.txt
+storage_state.json
+.cookies
+x_*.curl
+*.curl

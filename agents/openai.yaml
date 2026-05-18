@@ -1,0 +1,4 @@
+interface:
+  display_name: "X Following Exporter"
+  short_description: "Export X following lists to JSON."
+  default_prompt: "Use $x-following-exporter to export my X following list from a saved Following API curl."
